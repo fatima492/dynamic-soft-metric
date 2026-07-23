@@ -1,0 +1,28 @@
+{
+  "table3": {
+    "Dynamic soft metric $D$": [
+      0.97,
+      1.0,
+      0.928,
+      0.86
+    ],
+    "Euclidean distance": [
+      0.94,
+      0.805,
+      0.86,
+      0.73
+    ],
+    "Static soft metric": [
+      0.936,
+      0.804,
+      0.848,
+      0.55
+    ],
+    "Shape-descriptor DTW": [
+      0.91,
+      0.629,
+      0.84,
+      0.53
+    ]
+  }
+}

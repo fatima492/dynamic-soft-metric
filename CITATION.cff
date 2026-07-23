@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: Dynamic Soft Metric reproducibility bundle
+message: >-
+  If you use this software, please cite the accompanying paper
+  "Dynamic Soft Distance Modeling for Uncertainty-Aware Robotic
+  Pattern Recognition".
+type: software
+license: MIT

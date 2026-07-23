@@ -1,0 +1,7 @@
+method,AUC,F1,classif_acc
+Dynamic soft metric $D$ (proposed),0.97,0.928,0.86
+Euclidean,0.94,0.86,0.73
+Static soft,0.936,0.848,0.55
+DTW,0.919,0.841,0.5
+shape DTW,0.91,0.84,0.53
+soft DTW,0.92,0.841,0.48

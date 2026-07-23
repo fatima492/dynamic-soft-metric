@@ -1,0 +1,35 @@
+# Configuration for the dynamic soft metric experiments.
+# Every experiment seeds its own RNG from `seed` so results are deterministic.
+
+seed: 0
+
+synthetic:
+  horizon_N: 200          # trajectory length
+  tau: 120                # step at which the force sensor becomes inactive
+  runs_M: 50              # independent runs per trajectory type
+  nominal_sigma: 0.05     # Gaussian measurement noise (nominal)
+  eps: [0.02, 0.03, 0.05] # epistemic interval half-widths (curvature/pressure/force)
+  short_anomaly_delta: [0.10, 0.18]   # magnitude range, short anomalies
+  long_anomaly_bias:   [0.04, 0.08]   # magnitude range, long anomalies
+
+metric:
+  distance: mid           # 'mid' (midpoint) or 'hausdorff'
+  time_scheme: uniform    # 'uniform' or 'exp'
+  sensor_scheme: equal    # 'equal' or 'variance'
+  gamma: 0.99             # exponential time-decay parameter
+  kappa: 0.5              # penalty for mismatched sensor availability
+
+highdim:
+  n_segments: [3, 5, 7]   # -> 6, 10, 14 sensors
+  ar1_rho: 0.85           # AR(1) correlation of the noise
+  student_t_df: 4         # heavy-tailed noise degrees of freedom
+
+runtime:
+  horizons: [100, 500, 1000]
+  sensor_counts: [3, 10]
+  repeats: 20
+
+uci:
+  data_dir: data/uci_robot_execution_failures
+  quant_half_width: 0.5   # +/-0.5 integer quantisation of the raw readings
+  dropout_rates: [0.0, 0.1, 0.2, 0.3, 0.4]

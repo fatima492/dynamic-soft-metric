@@ -1,0 +1,7 @@
+method,AUC,F1,balanced_acc
+DSM,0.987,0.983,0.964
+Euclidean,0.989,0.985,0.964
+Static soft,0.924,0.953,0.873
+DTW,0.989,0.985,0.964
+shape DTW,0.986,0.984,0.965
+soft DTW,0.989,0.985,0.964
